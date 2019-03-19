@@ -1,0 +1,1 @@
+1. Deciding the project idea
