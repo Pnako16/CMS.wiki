@@ -6,7 +6,7 @@
 * I also suggested some rules to follow , in order to have a good progress of our work.
 * I created a group in Whatsapp , where we could share our ideas and communicate for the project day by day.
 
-# WEEK 3 ()
+# WEEK 3 (18.03.2019-22.03.2019)
 
 * I created a github account.
 fdfdfd
