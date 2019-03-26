@@ -1,9 +1,18 @@
-# WEEK 1
+# WEEK 1 (04.03.2019 - 8.03.2019)
 
-Ardit: Suggested the idea of Hotel Managment System as a project topic
+# WEEK 2 (11.03.2019 - 15.03.2019)
 
-Xhensila: Suggested a web-based application related to hospitals
+* In the first meeting as a group we initially exchanged our contact information and determined to hold team meetings every Tuesday and Thursday, days that were agreeable for everyone. 
+* We elected Pironada Nako to be our team leader.
+* We discussed in general about project ideas which were the following:
+    - Ardit Gega: Hotel Management System
+    - Gerald Jovani: Library Management System
+    - Keti Hysi: Polyclinic Management System
+    - Pironada Nako: Learning Management system & Epoka Interactive System
+    - Xhensila Lakti: Intelligent Tourist
+* We discussed options, approaches, what will be involved in our project and which platforms may we use.
 
+# WEEK 3 (18.03.2019 - 22.03.2019)
 All in the team:
 
 * Had our first project meeting together
