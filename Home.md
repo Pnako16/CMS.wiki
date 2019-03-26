@@ -18,6 +18,7 @@
    3. Client Representative: Xhensila Lakti , Pironada Nako, Ardit Gega
    4. Tester: All in the team
    5. Researcher: Gerald Jovani, Keti Hysi
+* Each of created an account in Asana in order to manage the team's work.
 
 # WEEK 3 (18.03.2019 - 22.03.2019)
 
