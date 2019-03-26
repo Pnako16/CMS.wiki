@@ -6,4 +6,7 @@
 * I gave the idea of creating an application for one clinic not for multiple clinics,i discussed this with the professor and 
   with my team members .
 # WEEK 3 (18.03.2019-22.03.2019)
-
+* I with my team members studied which database is more portable for PHPSTORM IDE.
+* I started to study with my team the frameworks we will use to build the project.
+* I made some search on some clinic web applications used worldwide,in order to get some ideas what to improve in our 
+  clinic. 
