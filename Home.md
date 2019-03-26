@@ -15,7 +15,7 @@
 * Roles were assigned:
    1. Team Captain: Pironada Nako
    2. Editor: Keti Hysi
-   3. Client Representative:Xhensila Lakti , Pironada Nako,Ardit Gega
+   3. Client Representative: Xhensila Lakti , Pironada Nako, Ardit Gega
    4. Tester: All in the team
    5. Researcher: Gerald Jovani, Keti Hysi
 
