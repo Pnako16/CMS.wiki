@@ -1,2 +1,8 @@
 # WEEK 1 (04.03.2019 - 08.03.2019)
 # WEEK 2 (11.03.2019 - 15.03.2019)
+
+* I created a github account.
+* I proposed my topic , 
+* As a team leader , I proposed my ideas for the roles of each group member.
+* I also suggested some rules to follow , in order to have a good progress of our work .
+* I created a group in whatsapp , where we could share our ideas and communicate for the project day by day.
