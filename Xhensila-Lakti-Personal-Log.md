@@ -1,8 +1,9 @@
 # WEEK 1 (04.03.2019-08.03.2019)
 # WEEK 2 (11.03.2019-15.03.2019)
-1.I had a meeting with my team members at one of the classes . 
-2. We created an account in asana in order for us to keep track of the projects progress.
-3. We created an account in github with epoka email.
-4. I gave the idea of creating an application for one clinic not for multiple clinics,i discussed this with the professor and with my team members .
+* I had a meeting with my team members at one of the classes . 
+* We created an account in asana in order for us to keep track of the projects progress.
+* We created an account in github with epoka email.
+* I gave the idea of creating an application for one clinic not for multiple clinics,i discussed this with the professor and 
+  with my team members .
 # WEEK 3 (18.03.2019-22.03.2019)
 
