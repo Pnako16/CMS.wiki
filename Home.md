@@ -22,6 +22,16 @@
 
 # WEEK 3
 
-* During this week we actually went in a Polyclinic in Tirana to gather some information. 
+* During this week we actually went in a Clinic in Tirana to gather some information. 
 * We asked the stuff if there was an existing software, what problems do they usually have and  how could a 
  software system help their everyday work.
+
+# WEEK 4
+
+* We discussed about the work progress on the database, front end and back end.
+* We discussed about the work done on the Requirements Specification Paper and about the organisation of the remaining part.
+* We decided to continue working on the first draft of “Requirements Specifications” and to divide the work among us.
+* Xhensila will continue her work on the Executive summary part of the Requirements Specification. 
+* Pironada will deal with the product/service description part.
+* Gerald will create the sketch designs.
+* Ardit and Keti will work together on the performance, data management, manageability, security and portability.
