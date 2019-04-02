@@ -1,19 +1,19 @@
-# WEEK 1
+# WEEK 1 (04.03.2019-08.03.2019)
 
-# WEEK 2
+# WEEK 2 (11.03.2019-15.03.2019)
 * I proposed my topic , Learning Management System & Epoka Interactive System.
 * As a team leader , I proposed my ideas for the roles of each group member.
 * I also suggested some rules to follow , in order to have a good progress of our work.
 * I created a group in Whatsapp , where we could share our ideas and communicate for the project day by day.
 
-# WEEK 3
+# WEEK 3 (18.03.2019-22.03.2019)
 
 * I created a github account.
 * I went in a clinic with all the other members of my team to get information.
 * I met the representative of the clinic and I think that this helped me to create a better understanding of what our project should consist of.
 * I decided to work mainly with the part of coding (html,css,js & php) together with Xhensila.
 
-# WEEK 4
+# WEEK 4 (25.03.2019-29.03.2019)
 
 * I worked with Functional and Non Functional requirements.
 * Together with my group members, I made a revise of all the document and made changes on some parts.
