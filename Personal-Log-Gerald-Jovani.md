@@ -11,3 +11,10 @@
 * Decided to work with PHPstorm and MY SQL  database.
 * Met with the group in one of the classes at epoka.
 * Gathered more information about our project and put it in asana.
+
+
+# week 4
+* we met with the group to see how far we went with the project.
+* created the scetch design for our website page.
+* worked on the executive summary for Requirments specification.
+* completed the first draft of the project.
