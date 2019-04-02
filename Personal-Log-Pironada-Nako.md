@@ -16,4 +16,5 @@
 # WEEK 4
 
 * I worked with Functional and Non Functional requirements.
-* Together with my group members 
+* Together with my group members, I made a revise of all the document and made changes on some parts.
+* I started working with the code of the project by making the html & css part of the home page and also some php code related with login/logout
