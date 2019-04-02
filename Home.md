@@ -32,5 +32,5 @@
 * We discussed about the work done on the Requirements Specification Paper and about the organisation of the remaining part.
 * We decided to continue working on the first draft of “Requirements Specifications” and to divide the work among us.
 * Gerald will continue her work on the Executive summary part of the Requirements Specification and will create the sketches.
-* Xhensila will deal with the product/service description part.
-* Ardit, Pironada and Keti will work together on the performance, data management, manageability, security and portability.
+* Xhensila will deal with the product/service description part and also help with functional requirements.
+* Ardit, Pironada and Keti will work together on functional and non functional requirements,the performance, data management, manageability, security and portability.
