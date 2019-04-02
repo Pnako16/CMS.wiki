@@ -12,3 +12,8 @@
 * I went in a clinic with all the other members of my team to get information.
 * I met the representative of the clinic and I think that this helped me to create a better understanding of what our project should consist of.
 * I decided to work mainly with the part of coding (html,css,js & php) together with Xhensila.
+
+# WEEK 4
+
+* I worked with Functional and Non Functional requirements.
+* Together with my group members 
