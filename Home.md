@@ -1,6 +1,6 @@
-# WEEK 1
+# WEEK 1 (04.03.2019-08.03.2019)
 
-# WEEK 2
+# WEEK 2 (11.03.2019-15.03.2019)
 
 * In the first meeting as a group we initially exchanged our contact information and determined to hold team meetings every Tuesday and Thursday, days that were agreeable for everyone. 
 * We elected Pironada Nako to be our team leader.
@@ -20,13 +20,13 @@
    5. Researcher: Gerald Jovani, Keti Hysi
 * Each of created an account in Asana in order to manage the team's work.
 
-# WEEK 3
+# WEEK 3 (18.03.2019-22.03.2019)
 
 * During this week we actually went in a Clinic in Tirana to gather some information. 
 * We asked the stuff if there was an existing software, what problems do they usually have and  how could a 
  software system help their everyday work.
 
-# WEEK 4
+# WEEK 4 (25.03.2019-29.03.2019)
 
 * We discussed about the work progress on the database, front end and back end.
 * We discussed about the work done on the Requirements Specification Paper and about the organisation of the remaining part.
