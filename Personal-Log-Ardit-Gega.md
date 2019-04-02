@@ -9,3 +9,9 @@
 * Started talking about the database and the framework that we will use
 * We agreed to use PHPStorm and My Sql Database
 * Started searching some database models to help us create an idea of what is needed for a clinic
+# Week 4
+* This I finished creating the first table on PHPMyAdmin.
+* We wrote the code and tried to connect it with the database.
+* I worked with Pironada and Keti on the perfomance, security and data management.
+* Together with Gerald , Keti and Pironada we edited the first draft.
+
