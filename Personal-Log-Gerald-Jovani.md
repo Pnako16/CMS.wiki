@@ -14,7 +14,7 @@
 
 
 # week 4
-* we met with the group to see how far we went with the project.
+* Met with the group to see how far we went with the project.
 * created the scetch design for our website page.
 * worked on the executive summary for Requirments specification.
 * completed the first draft of the project.
