@@ -36,11 +36,18 @@
 * Ardit, Pironada and Keti will work together on functional and non functional requirements,the performance, data management, manageability, security and portability.
 
 # WEEK 5 (01.04.2019-05.04.2019)
-
+* We discussed about the UML schemas that we are going to work on.
+* We helped each other to understand some part of the schemas in order to not have difficulties when working for the second draft.
+* We decided to partition the work  of the second draft.
+* We decided to start working on the second draft by sketching the schemas and writing further requirements on paper.
+*Pironada, Keti and Xhensila will deal with all parts of UML like actors , scenarios,activity diagrams,use cases,ERD,DFD etc.
+*Gerald and Ardit will sketch in computer , the schemas sketchec by us on paper.
 
 # WEEK 6 (08.04.2019-12.04.2019)
-
-
+*We helped each other to understand some part of the schemas in order to not have difficulties when working for the second draft.
+*We discussed about the UML schemas that we are going to work on.
+*We decided to start working on the second draft by sketching the schemas and writing further requirements on paper
+*This week we will not be able to work because of midterms.
 # WEEK 7 (15.04.2019-19.04.2019)
 MIDTERMS WEEK
 
