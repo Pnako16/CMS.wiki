@@ -40,15 +40,21 @@
 * We helped each other to understand some part of the schemas in order to not have difficulties when working for the second draft.
 * We decided to partition the work  of the second draft.
 * We decided to start working on the second draft by sketching the schemas and writing further requirements on paper.
-*Pironada, Keti and Xhensila will deal with all parts of UML like actors , scenarios,activity diagrams,use cases,ERD,DFD etc.
-*Gerald and Ardit will sketch in computer , the schemas sketchec by us on paper.
+* Pironada, Keti and Xhensila will deal with all parts of UML like actors , scenarios,activity diagrams,use cases,ERD,DFD etc.
+* Gerald and Ardit will sketch in computer , the schemas sketchec by us on paper.
 
 # WEEK 6 (08.04.2019-12.04.2019)
-*We helped each other to understand some part of the schemas in order to not have difficulties when working for the second draft.
-*We discussed about the UML schemas that we are going to work on.
-*We decided to start working on the second draft by sketching the schemas and writing further requirements on paper
-*This week we will not be able to work because of midterms.
+* We helped each other to understand some part of the schemas in order to not have difficulties when working for the second draft.
+* We discussed about the UML schemas that we are going to work on.
+* We decided to start working on the second draft by sketching the schemas and writing further requirements on paper
+* This week we will not be able to work because of midterms.
+
 # WEEK 7 (15.04.2019-19.04.2019)
 MIDTERMS WEEK
 
 # WEEK 8 (22.04.2019-26.04.2019)
+* We discussed about what are our ideas for the scenarios , use cases etc.
+* We discussed about the things that we don’t understand for sketching the schemas.
+* We decided that the second draft has to be finished by Tuesday 7th.
+* Pironada ,Xhensila and Keti will work on all the UML part,combining the tasks with each other.
+* Ardit and Gerald will sketch the schemas on computer.
