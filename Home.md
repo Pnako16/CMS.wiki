@@ -34,3 +34,14 @@
 * Gerald will continue her work on the Executive summary part of the Requirements Specification and will create the sketches.
 * Xhensila will deal with the product/service description part and also help with functional requirements.
 * Ardit, Pironada and Keti will work together on functional and non functional requirements,the performance, data management, manageability, security and portability.
+
+# WEEK 5 (01.04.2019-05.04.2019)
+
+
+# WEEK 6 (08.04.2019-12.04.2019)
+
+
+# WEEK 7 (15.04.2019-19.04.2019)
+MIDTERMS WEEK
+
+# WEEK 8 (22.04.2019-26.04.2019)
