@@ -18,3 +18,24 @@
 * I worked with Functional and Non Functional requirements.
 * Together with my group members, I made a revise of all the document and made changes on some parts.
 * I started working with the code of the project by making the html & css part of the home page and also some php code related with login/logout
+
+# WEEK 5 (01.04.2019-05.04.2019)
+
+* I decided how to partition the work among us by starting working for the second material.
+* I decided that the work will first continue on paper and we will try to learn as much as possible about the schemas than discuss problems with each other.
+* I am going to deal with activity diagrams and DFD.
+
+# WEEK 6 (08.04.2019-12.04.2019)
+
+* Continued learning schemas and starting drawing some of them to get an idea. 
+
+# WEEK 7 (15.04.2019-19.04.2019)
+
+* Midterms week
+
+# WEEK 8 (22.04.2019-26.04.2019)
+
+* My work on the schemas will be combined with Keti and Xhensila.
+* I decided that Ardit and Gerald will draw the schemaswe give them on computer.
+
+
