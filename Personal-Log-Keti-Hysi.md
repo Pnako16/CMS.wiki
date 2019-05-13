@@ -20,3 +20,25 @@
 ### (25.03.2019-29.03.2019)
 * During this week I have been working on the database.
 * I also gave my contribution to the "Requirement Specification" document. I mainly worked on the non-functional part like manageability, data management, portability etc.
+
+# Week 5
+### (01.04.2019-05.04.2019)
+* I took part in the discussion about the UML schemas and gave my ideas about them in general.
+* After partitioning the work I agreed to mainly work on class and ER diagrams.
+* Suggestions about the code development were made.
+
+# Week 6
+### (08.04.2019-12.04.2019)
+* I stared working on my part in the Second Draft.
+* After consulting with other members of the group I created a precise idea of the schemas I am expected to do.
+
+
+# Week 7
+###(15.04.2019-19.04.2019)
+**MIDTERMS WEEK**
+
+# Week 8
+###(22.04.2019-26.04.2019)
+* I did the use cases, ER diagram and class diagram.
+* I proceed the work with database.
+* Reviewed functional requirements, assumptions and functional requirements of the first draft with Pironada Nako.
