@@ -28,7 +28,7 @@
 * Continued with the work of the UML schemas.
 
 # week 7
-*midterm week.
+* midterm week.
 
 # week 8
 * I drew the schemas on the computer.
