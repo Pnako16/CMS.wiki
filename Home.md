@@ -59,4 +59,4 @@ MIDTERMS WEEK
 * Pironada ,Xhensila and Keti will work on all the UML part,combining the tasks with each other.
 * Ardit and Gerald will sketch the schemas on computer.
 
-# WEEK 8 (22.04.2019-26.04.2019)
+# WEEK 9 (29.04.2019-03.05.2019)
