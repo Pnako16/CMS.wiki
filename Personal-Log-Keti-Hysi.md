@@ -38,7 +38,7 @@
 **MIDTERMS WEEK**
 
 # Week 8
-###(22.04.2019-26.04.2019)
+### (22.04.2019-26.04.2019)
 * I did the use cases, ER diagram and class diagram.
 * I proceed the work with database.
 * Reviewed functional requirements, assumptions and functional requirements of the first draft with Pironada Nako.
