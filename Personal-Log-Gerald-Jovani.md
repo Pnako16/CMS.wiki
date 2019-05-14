@@ -18,3 +18,19 @@
 * created the scetch design for our website page.
 * worked on the executive summary for Requirments specification.
 * completed the first draft of the project.
+
+# week 5
+* Decided what to do with the UML schemas.
+* Worked the schemas on paper.
+* Discussed about the code.
+
+# week 6
+* Continued with the work of the UML schemas.
+
+# week 7
+*midterm week.
+
+# week 8
+* I drew the schemas on the computer.
+* continued with the work on the code.
+* Discussed about some issues we had with the project.
