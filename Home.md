@@ -58,3 +58,5 @@ MIDTERMS WEEK
 * We decided that the second draft has to be finished by Tuesday 7th.
 * Pironada ,Xhensila and Keti will work on all the UML part,combining the tasks with each other.
 * Ardit and Gerald will sketch the schemas on computer.
+
+# WEEK 8 (22.04.2019-26.04.2019)
