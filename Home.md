@@ -74,7 +74,7 @@ MIDTERMS WEEK
 
 # WEEK 11 (13.05.2019-17.05.2019)
 * We delivered the work.
-* Got advices from the professor.
+* Got advices from the professor in order to develop our document in a better way 
 * Decided to continue work with the rest of diagrams and with coding.
 
 # WEEK 12 (20.05.2019-24.05.2019)
