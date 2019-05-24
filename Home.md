@@ -61,20 +61,20 @@ MIDTERMS WEEK
 * Ardit and Gerald will sketch the schemas on computer.
 
 # WEEK 9 (29.04.2019-03.05.2019)
-*Pironada did the scenarios, use cases, collaboration diagrams, DFD, activity diagrams and with coding(back end & front end).
-*Keti worked on state diagrams, class diagrams, ERD, use cases and the database of the project.
-*Xhensila worked with coding(back end & front end) and also helped on designing activity diagrams and scenarios.
-*Ardit and Gerald worked with designing sketches with the computer.
+* Pironada did the scenarios, use cases, collaboration diagrams, DFD, activity diagrams and with coding(back end & front end).
+* Keti worked on state diagrams, class diagrams, ERD, use cases and the database of the project.
+* Xhensila worked with coding(back end & front end) and also helped on designing activity diagrams and scenarios.
+* Ardit and Gerald worked with designing sketches with the computer.
 
 # WEEK 10 (06.05.2019-10.05.2019)
-*Pironada did the scenarios, use cases, collaboration diagrams, DFD, activity diagrams and with coding.
-*Keti worked on state diagrams, class diagrams, ERD, and use cases.
-*Xhensila worked with coding and also helped on designing activity diagrams and scenarios.
-*Ardit and Gerald worked with designing sketches with the computer.
+* Pironada did the scenarios, use cases, collaboration diagrams, DFD, activity diagrams and with coding.
+* Keti worked on state diagrams, class diagrams, ERD, and use cases.
+* Xhensila worked with coding and also helped on designing activity diagrams and scenarios.
+* Ardit and Gerald worked with designing sketches with the computer.
 
 # WEEK 11 (13.05.2019-17.05.2019)
-*We delivered the work.
-*Got advices from the professor.
-*Decided to continue work with the rest of diagrams and with coding.
+* We delivered the work.
+* Got advices from the professor.
+* Decided to continue work with the rest of diagrams and with coding.
 
 # WEEK 12 (20.05.2019-24.05.2019)
