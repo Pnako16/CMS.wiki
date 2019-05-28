@@ -38,4 +38,13 @@
 * My work on the schemas will be combined with Keti and Xhensila.
 * I decided that Ardit and Gerald will draw the schemaswe give them on computer.
 
+# WEEK 9 (29.04.2019-03.05.2019)
+* I did the scenarios, use cases, collaboration diagrams, sequence diagrams, DFD, activity diagrams and coding(back end & front end).
 
+# WEEK 10 (06.05.2019-10.05.2019)
+* I did the scenarios, use cases, collaboration diagrams, sequence diagrams, DFD, activity diagrams and coding(back end & front end).
+
+# WEEK 11 (13.05.2019-17.05.2019)
+* Together with the group we delivered the second draft to our professor.
+* We got advices from him in order to do better. 
+* This week we will continue work with the other diagrams.
