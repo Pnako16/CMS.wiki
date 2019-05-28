@@ -68,7 +68,7 @@ MIDTERMS WEEK
 
 # WEEK 10 (06.05.2019-10.05.2019)
 * Pironada did the scenarios, use cases, collaboration diagrams, sequence diagrams, DFD, activity diagrams and coding.
-* Keti worked on state diagrams, class diagrams, ERD, and use cases.
+* Keti worked on state diagrams, class diagrams, ERD, use cases and the database of the project.
 * Xhensila worked with coding and also helped on designing activity diagrams and scenarios.
 * Ardit and Gerald worked with designing sketches with the computer.
 
