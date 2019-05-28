@@ -78,3 +78,6 @@ MIDTERMS WEEK
 * Decided to continue work with the rest of diagrams and with coding.
 
 # WEEK 12 (20.05.2019-24.05.2019)
+
+
+# WEEK 13 (27.05.2019-31.05.2019)
