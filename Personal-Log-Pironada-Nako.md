@@ -48,3 +48,7 @@
 * Together with the group we delivered the second draft to our professor.
 * We got advices from him in order to do better. 
 * This week we will continue work with the other diagrams.
+
+# WEEK 12 (20.05.2019-24.05.2019)
+
+# WEEK 13 (27.05.2019-31.05.2019)
