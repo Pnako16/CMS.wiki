@@ -42,3 +42,27 @@
 * I did the use cases, ER diagram and class diagram.
 * I proceed the work with database.
 * Reviewed functional requirements, assumptions and functional requirements of the first draft with Pironada Nako.
+
+# WEEK 9 
+### (29.04.2019-03.05.2019)
+I worked on state diagrams, class diagrams, ERD, use cases and the database of the project.
+
+
+# WEEK 10 
+### (06.05.2019-10.05.2019)
+I continued to work on state diagrams, class diagrams, ERD , use cases , DB schema,component diagrams and the database of the project.
+
+
+# WEEK 11
+### (13.05.2019-17.05.2019)
+We delivered the work.
+Got advices from the professor in order to develop our document in a better way
+Decided to continue work with the rest of diagrams and with coding.
+
+# WEEK 12 
+### (20.05.2019-24.05.2019)
+We continued work with the diagrams and the improvement of our document.
+
+# WEEK 13 
+### (27.05.2019-31.05.2019)
+Keti worked on state diagrams, class diagrams, ERD , use cases , DB schema,component diagrams and the database of the project.
