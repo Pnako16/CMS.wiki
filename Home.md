@@ -85,3 +85,8 @@ MIDTERMS WEEK
 * Keti worked on state diagrams, class diagrams, ERD , use cases , DB schema,component diagrams and the database of the project.
 * Xhensila worked with coding and also helped on designing activity diagrams, scenarios , object diagrams,component diagrams and coding.
 * Ardit and Gerald worked with designing sketches with the computer.
+
+# WEEK 14 (03.06.2019-07.06.2019)
+* We reviewed everything together.
+* We tried to improve some parts.
+* The project is delivered on 07/06/2019.
