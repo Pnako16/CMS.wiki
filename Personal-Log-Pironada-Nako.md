@@ -50,5 +50,13 @@
 * This week we will continue work with the other diagrams.
 
 # WEEK 12 (20.05.2019-24.05.2019)
+* I worked on requirements,activity diagrams,state diagrams ,collaboration diagram , component diagram,deployment diagram,sequence diagrams, use cases , user scenarios  and coding (back end-front end).
 
 # WEEK 13 (27.05.2019-31.05.2019)
+* I worked on requirements,activity diagrams,state diagrams ,collaboration diagram , component diagram,deployment diagram,sequence diagrams, use cases , user scenarios,planning techniques and coding (back end-front end).
+
+# WEEK 14 (03.06.2019-07.06.2019)
+*  I worked on requirements,activity diagrams,state diagrams ,collaboration diagram , component diagram,deployment diagram,sequence diagrams, use cases , user scenarios  and coding (back end-front end).
+* I reviewed everything about the project.
+* I tried to improve some things.
+* On 07/06/2019 the project will be delivered.
