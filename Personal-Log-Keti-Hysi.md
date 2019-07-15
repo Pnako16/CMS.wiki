@@ -65,4 +65,4 @@ We continued work with the diagrams and the improvement of our document.
 
 # WEEK 13 
 ### (27.05.2019-31.05.2019)
-Keti worked on state diagrams, class diagrams, ERD , use cases , DB schema,component diagrams and the database of the project.
+I worked on state diagrams, class diagrams, ERD , use cases , DB schema,component diagrams and the database of the project.
